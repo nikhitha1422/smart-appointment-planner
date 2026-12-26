@@ -4,7 +4,10 @@ from fastapi.middleware.cors import CORSMiddleware
 app = FastAPI()
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+    "http://localhost:5173",
+    "https://smart-appointment-planner.vercel.app"
+],
     allow_methods=["*"],
     allow_headers=["*"],
 )
