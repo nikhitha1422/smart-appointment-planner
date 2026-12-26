@@ -13,9 +13,9 @@ function App() {
     const [year, month, day] = date.split("-")
 
     try {
-      const response = await fetch(
-        `http://127.0.0.1:8000/check-appointment?year=${year}&month=${month}&date=${day}`
-      )
+  const response = await fetch(
+    `https://smart-appointment-planner.onrender.com/check-appointment?year=${year}&month=${month}&date=${day}`
+  )
 
       if (!response.ok) {
         throw new Error("API request failed")
